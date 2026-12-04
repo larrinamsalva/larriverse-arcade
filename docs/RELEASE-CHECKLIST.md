@@ -65,7 +65,7 @@ Browser evidence does not replace the manual gameplay, real-device, print, and v
 - [ ] KidsCoin Family App — open a twenty-question lesson bank without a PIN, finish one three-question round, assign a chore, approve its KC, and restore the save.
 - [ ] Brain Sweat Expanded — complete one reviewed activity and confirm queued tiers remain locked.
 - [ ] Brain Sweat Life Skills — complete one reviewed lesson and confirm world progress persists.
-- [ ] Bubble Resonance Φ369 — clear levels 10, 20, 40 and 60 with ordinary and special bubbles and verify empty fields progress automatically, including a clear 10→11 transition, without being trapped by a shot message; confirm manual Next level advances once, final level 60 shows a win, and reset cancels timers. Keep glossy numbered bubbles, sound opt-in, accessibility, and the creative-theme medical boundary visible.
+- [ ] Bubble Resonance Φ369 — clear levels 10, 20, 40, 60 and 80 with ordinary and special bubbles. Check all four chapter paintings behind visible numbers and the aim line in light, dark and high contrast. Verify empty fields progress automatically, including 10→11, without being trapped by a shot message; manual Next level advances once; level 80 shows a win; and reset cancels timers. Keep sound opt-in, accessibility, and the creative-theme medical boundary visible.
 - [ ] Chill Brain Rewards — finish and leave-gently paths both save correctly.
 - [ ] Creative Calm Cove — draw with pointer and touch, test erase and undo/redo, switch mirror/radial symmetry, use Spiro Garden and Creature Spark, add stickers, explore cards across all eight chapters, save/reload locally, export PNG, and confirm there is no timer or wrong-answer pressure.
 - [ ] Date Detective — solve representative cases from all eight chapters, verify clear wrong-answer feedback and Clear my choice, confirm formula Use By handling, after-opening date math, lot-code no-guess guidance, local resume, dark/high contrast, and 390px reflow.
@@ -73,18 +73,18 @@ Browser evidence does not replace the manual gameplay, real-device, print, and v
 - [ ] Road Trip Quest — change the learning path, win one city battle, reload, and confirm path and route progress persist.
 - [ ] Road Trip Quest GPS — complete one Demo Mode encounter and verify Live Movement remains opt-in.
 - [ ] Bridge Buddies — Finish sixty bridge challenges with free unlimited planks, beams and triangle braces. Verify that four strongest braces can cross without any token restrictions, and confirm weak supports can be replaced or cleared at no cost. Test keyboard/touch, light/dark themes, and saved completion.
-- [ ] Water Works — Rotate the pipes through all sixty increasingly winding networks, passing through the toy filter from the left reservoir to the right-side town.
-- [ ] Harbor Helpers — Complete sixty advancing island deliveries, matching each load exactly to its request and respecting the displayed boat capacity.
+- [ ] Water Works — Rotate the pipes through all eighty increasingly winding networks, passing through the toy filter from the left reservoir to the right-side town.
+- [ ] Harbor Helpers — Complete eighty advancing island deliveries, matching each load exactly to its request and respecting the displayed boat capacity.
 - [ ] Pantry Picnic — Finish ten scenarios per round from 60 different picnic requests across six themes. Confirm six rounds show every question once before repeating, all 60 are solvable, leftover constraints are honored, and touchscreen/keyboard, light/dark/high-contrast, sound-off and local completion work.
 - [ ] Compass Cove — Follow sixty unique treasure routes through twelve advancement ranks by following clues from island landmarks. North is up, east is right, south is down, and west is left on this map.
-- [ ] Cipher Club — Use the toy A–H alphabet and a shared number key to encode or decode sixty messages that grow from three to nine letters.
+- [ ] Cipher Club — Encode or decode eighty messages; check A–H through level 60, A–T at 61–70, A–Z at 71–80, the live decoder wheel, and saved progress.
 - [ ] Trade Town — Fill three shopping requests within their pretend budgets. Compare bundle sizes, unit prices, and delivery fees. You can return items before checkout.
 - [ ] Critter Council — Complete twenty neighborhoods and eighty requests, verify all four advancement ranks, and check the central cards in light, dark, and high-contrast modes.
-- [ ] Pocket Planet — Play ten projects focused on food, gardening, and building. Reject irrelevant supplies and incorrect step orders, check that no purchase or coins are requested, replay thirty unique projects, and verify themes, keyboard/touch, local completion, and sound-off.
+- [ ] Pocket Planet — Play representative projects across its sixty-step saved journey focused on food, gardening, and building. Reject irrelevant supplies and incorrect step orders, check that no purchase or coins are requested, and verify themes, keyboard/touch, local completion, and sound-off.
 - [ ] Scam Sleuth — Complete ten unique questions per round and all sixty across six no-repeat rounds; verify correct and incorrect feedback, saved completions, sound-off, accessibility and keyboard/mobile use.
 - [ ] Kindness Quest — Complete ten unique questions per round and all sixty across six no-repeat rounds; verify correct and incorrect feedback, saved completions, sound-off, accessibility and keyboard/mobile use.
 - [ ] Fact Finder — Complete ten unique questions per round and all sixty across six no-repeat rounds; verify correct and incorrect feedback, saved completions, sound-off, accessibility and keyboard/mobile use.
-- [ ] Repair Café — Complete ten unique questions per round and all sixty across six no-repeat rounds; verify correct and incorrect feedback, saved completions, sound-off, accessibility and keyboard/mobile use.
+- [ ] Repair Café — Complete the sixty distinct, saved four-step repairs across six chapters; verify out-of-order feedback, resume, replay, sound-off, accessibility and keyboard/mobile use.
 - [ ] Time Trail — Complete 60 progressively longer routes across six chapters; check 5×5, 6×6 and 7×7 maps, 3–5 collectible flags, reachable finish, limits, retries, on-device checkpoint/reload, saved best stars, theme contrast, touch/keyboard and sound-off. Keep manual approval.
 - [ ] Garden Guardians — Complete all eight gardens, check crop quotas and scarce-water targets, visit all four ranks, test light/dark/high-contrast on phone, and verify stars, keyboard use, and local completion.
 - [ ] Energy Island — Complete eight islands and four ranks, verify shifting four-day forecasts, solar/wind/battery budgets, after-dark storage, clear-build, energy log, accessibility, and local completion.
@@ -93,7 +93,7 @@ Browser evidence does not replace the manual gameplay, real-device, print, and v
 - [ ] Lemonade Lab — Complete a full Lemonade Lab round using touch and keyboard, read the feedback, confirm one saved completion, then verify replay and sound-off behavior.
 - [ ] Beat Builder — Complete a full Beat Builder round using touch and keyboard, read the feedback, confirm one saved completion, then verify replay and sound-off behavior.
 
-- [ ] Traffic Town — complete six ten-question rounds, confirm all 60 signs appear before the bank cycles, inspect the dimensional regulatory, caution, service, animal, farm, route, and emergency signs, read the explanations, and verify the game does not claim to replace official permit study or licensing.
+- [ ] Traffic Town — complete twelve ten-sign chapters and confirm all 120 distinct sign levels, inspect the dimensional regulatory, caution, service, animal, farm, route, and emergency signs, read the explanations, and verify the game does not claim to replace official permit study or licensing.
 - [ ] Street Safety Scout — complete two fifteen-stop routes, confirm each route contains three scenes from all five safety zones, verify the second route uses unseen scenes, inspect roadside-caution art, and confirm local-law and real-emergency boundaries stay visible.
 
 ## Learning Goals pass
@@ -205,7 +205,7 @@ The collection includes 40 playable games across learning, practical skills, cre
 - **Traffic Town** — Read traffic signs & choose safe actions. Complete a round, inspect explanations, replay for a fresh set, and check one saved completion with sound off.
 - **Street Safety Scout** — Identify signs, signals, vehicle lights, roadside warnings, and hazards. Complete a fifteen-stop route, inspect explanations, replay for unseen scenes, and check one saved completion with sound off.
 - **Weather Watchers** — Read sky clues and simple forecasts. Complete all 60 picture challenges across four ranked chapters and check one saved completion with sound off.
-- **Garden Grow & Harvest** — Build, plant, care, harvest, and store. Complete all 60 picture challenges across four ranked chapters and check one saved completion with sound off.
+- **Garden Grow & Harvest** — Build, plant, care, harvest, and store. Complete all 80 picture challenges across four ranked chapters and check one saved completion with sound off.
 - **Pocket Planet** — Planning a budget. Complete a round, inspect the feedback, replay, and check one saved completion with sound off.
 - **Scam Sleuth** — Spotting online tricks. Complete a round, inspect the feedback, replay, and check one saved completion with sound off.
 - **Kindness Quest** — Listening & boundaries. Complete a round, inspect the feedback, replay, and check one saved completion with sound off.
@@ -233,11 +233,11 @@ The collection includes 40 playable games across learning, practical skills, cre
 
 See [the expedition guide](EXPEDITIONS.md) for game mechanics and new artwork.
 
-- [ ] **Kids Sudoku World** — Solve representative Levels 1, 20→21, 40→41, and 59→60. Check each 4×4, 6×6, and 9×9 board, correct row/column/box rules, pencil notes, hint, undo, picture mode, mistake feedback, local reload, keyboard and touch controls, high contrast, dark mode, sound-off and full 60-level completion. Preserve all human approval requirements.
+- [ ] **Kids Sudoku World** — Solve representative Levels 1, 20→21, 40→41, 60→61, and 79→80. Check each 4×4, 6×6, and 9×9 board, correct row/column/box rules, pencil notes, hint, undo, picture mode, mistake feedback, local reload, keyboard and touch controls, high contrast, dark mode, sound-off and full 80-level completion. Preserve all human approval requirements.
 
 - [ ] **Word Search World** — Solve 6×6, 7×7, 8×8, 9×9, 10×10 and 12×12 challenges; verify sixty unique solvable grids, finger-swipe, two-tap and keyboard controls, diagonal/backwards words, hint feedback, saved word progress, stars, unlocks, final Level 60 win, dark/light/contrast and phone display. Preserve human approval requirements.
 
-- [ ] **Crossword World** — Solve real crossing clues in Levels 1, 20, 40 and 60; test Across/Down toggling at intersections, 26-letter on-screen keyboard, physical keyboard, corrections, hint, check word and board, local resume, stars, Next Level, last-level victory, mobile 320px reflow, light/dark/high-contrast modes. Do not approve gallery or device QA without human review.
+- [ ] **Crossword World** — Solve real crossing clues in Levels 1, 20, 40, 60 and 80; test Across/Down toggling at intersections, 26-letter on-screen keyboard, physical keyboard, corrections, hint, check word and board, local resume, stars, Next Level, last-level victory, mobile 320px reflow, light/dark/high-contrast modes. Do not approve gallery or device QA without human review.
 
 ## Dino Discovery World hands-on review
 

@@ -1,6 +1,6 @@
 # LarriVerse Arcade ✦
 
-A free, kid- and teen-friendly arcade with **40 playable games**, including a new 60-level Word Search World, including Kids Sudoku World's 60 progressive puzzles, original illustrated worlds, device-local progress, and practical skills to explore together. [Play the arcade](https://larrinamsalva.github.io/larriverse-arcade/).
+A free, kid- and teen-friendly arcade with **40 playable games**, including Word Search World's 60 puzzles and Kids Sudoku World's 80 progressive puzzles, original illustrated worlds, device-local progress, and practical skills to explore together. [Play the arcade](https://larrinamsalva.github.io/larriverse-arcade/).
 
 The magical visual system adds cheerful daylight, moonlit dark mode, a follow-device option, richer SVG materials and scenery, and **Bloom**, a hideable local adventure buddy with a different welcome and hint for every game. See the [magical makeover guide](docs/MAGICAL-MAKEOVER.md).
 
@@ -30,7 +30,7 @@ A 60-second learning safari where players catch creatures, answer mixed question
 
 ### Bubble Resonance Φ369
 
-A twenty-level bubble-shooter built from Larrina's original PHI·369 prototype. Players aim glossy round numbered bubbles, bank shots, match six frequency colors, drop floating clusters, raise Tφ coherence, and build resonance through PHI-chain score multipliers.
+An eighty-level bubble-shooter built from Larrina's original PHI·369 prototype. Players aim glossy round numbered bubbles, bank shots, match six frequency colors, drop floating clusters, raise Tφ coherence, and build resonance through PHI-chain score multipliers.
 
 The frequency names are preserved as creative game themes. The cabinet explicitly does not present them as medical claims.
 
@@ -234,11 +234,11 @@ The workflow in `.github/workflows/pages.yml` validates and builds an allowliste
 
 MIT for repository code unless a file states otherwise. Third-party fonts, maps, libraries, and media remain subject to their own licenses.
 
-**Crossword World** is a full 60-level clue-based puzzle game with increasingly tricky real Across/Down crossings, accessible letter entry, free hints, and saved progress.
+**Crossword World** is a full 80-level clue-based puzzle game with increasingly tricky real Across/Down crossings, accessible letter entry, free hints, and saved progress.
 
 **60-challenge audit:** Run `npm run audit:worlds` to see verified counts for every arcade game. Some still need genuine new levels; see [the game-by-game audit](docs/WORLD-60-LEVEL-AUDIT.md). Do not count repeated free-play sessions as different challenges.
 
-Four additional expedition worlds now provide **sixty playable challenges each**: Water Works, Harbor Helpers, Compass Cove and Cipher Club. Together with the other 60-level worlds, **23 of 40 mainline games** have fully authored sequential progressions. The remaining worlds are tracked in [our honest audit](docs/WORLD-60-LEVEL-AUDIT.md).
+The expanded expedition journeys include **80 levels** each in Water Works, Harbor Helpers, and Cipher Club, plus **60 routes** in Compass Cove. The current `npm run audit:worlds` inventory reports **29 of 40 cabinets** with at least 60 authored sequential challenges; the others include optional mission paths or open-ended play. See the [game-by-game audit](docs/WORLD-60-LEVEL-AUDIT.md) for its historical milestones and run the command for current counts.
 
 
 ## New picture-choice learning worlds 🕷️🩹
