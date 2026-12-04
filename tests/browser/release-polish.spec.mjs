@@ -374,7 +374,7 @@ test('Bubble Resonance advances through the first twenty of eighty levels with n
   const box = await game.boundingBox();
   for(let level=1;level<=20;level++) {
     await expect(page.locator('#level')).toHaveText(`${level} / 80`);
-    const scoreAtStart = await page.locator('#score').innerText();
+    const scoreAtStart = await page.locator('#score').textContent();
     await game.click({ position: { x: box.width * .5, y: box.height * .35 } });
     await expect(page.locator('#game')).toHaveAttribute('aria-busy', 'true');
     // In CI a busy canvas may render fewer frames per second than on a laptop.
@@ -385,7 +385,7 @@ test('Bubble Resonance advances through the first twenty of eighty levels with n
       await expect(page.locator('#reset')).toHaveText(`Continue to level ${level+1}`);
       await expect(page.locator('#levelAction')).toBeVisible();
       await expect(page.locator('#levelAction')).toContainText('Next level');
-      const clearedScore = await page.locator('#score').innerText();
+      const clearedScore = await page.locator('#score').textContent();
       expect(Number(clearedScore.replaceAll(',', ''))).toBeGreaterThanOrEqual(Number(scoreAtStart.replaceAll(',', '')));
       await page.locator('#levelAction').click();
       await expect(page.locator('#level')).toHaveText(`${level+1} / 80`);
