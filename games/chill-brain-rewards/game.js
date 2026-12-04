@@ -4,6 +4,12 @@
   const GAME_ID = 'chill-brain-rewards';
   const SAVE_KEY = 'larriverse.chillBrain.v1';
   const SETTINGS_KEY = 'larriverse.chillBrain.settings.v1';
+  const MISSION_SCENES = {
+    'leaf-breathing': { src: '../../assets/world-motion/backgrounds/woodland.webp', alt: 'Sunlight on a peaceful forest path' },
+    'wave-breathing': { src: '../../assets/world-motion/backgrounds/energy-coast-sunny.webp', alt: 'A quiet blue ocean beside a grassy shore' },
+    'chaos-shield': { src: '../../assets/world-motion/backgrounds/rover-crystal.webp', alt: 'A softly glowing purple crystal cave' },
+    'sleep-moon-journey': { src: '../../assets/world-motion/backgrounds/energy-coast-night.webp', alt: 'Moonlight above a calm ocean shore' }
+  };
   const todayKey = () => new Date().toISOString().slice(0, 10);
   const $ = selector => document.querySelector(selector);
   const fresh = () => ({
@@ -175,6 +181,8 @@
     running = false;
     paused = false;
     $('#sessionWorld').textContent = mission.world;
+    $('#sessionArt').src = MISSION_SCENES[mission.id].src;
+    $('#sessionArt').alt = MISSION_SCENES[mission.id].alt;
     $('#sessionIcon').textContent = mission.icon;
     $('#sessionName').textContent = mission.name;
     $('#sessionCue').textContent = 'Settle in and choose Start.';
@@ -287,7 +295,8 @@
     $('#missionGrid').innerHTML = manifest.missions.map(mission => {
       const recommended = mission.id === profile.recommendedMission;
       const done = state.completedMissionIds.includes(mission.id);
-      return `<article class="mission-card ${recommended ? 'recommended' : ''}">${recommended ? '<span class="recommended-tag">Recommended</span>' : ''}<div class="mission-icon">${mission.icon}</div><span class="mission-world">${esc(mission.world)}</span><h3>${esc(mission.name)}</h3><p>${esc(mission.steps[0])}. ${esc(mission.steps[mission.steps.length - 1])}.</p><div class="mission-meta"><span>${Math.round(mission.durationSeconds / 60)} min</span><span>+${mission.sourceXp} XP</span><span>${done ? '✓ Practiced' : 'Gentle'}</span></div><button class="primary" data-mission="${mission.id}">${done ? 'Practice again' : 'Start mission'}</button></article>`;
+      const scene = MISSION_SCENES[mission.id];
+      return `<article class="mission-card ${recommended ? 'recommended' : ''}">${recommended ? '<span class="recommended-tag">Recommended</span>' : ''}<img class="mission-art" src="${scene.src}" alt="${scene.alt}" loading="lazy"><span class="mission-world">${esc(mission.world)}</span><h3>${esc(mission.name)}</h3><p>${esc(mission.steps[0])}. ${esc(mission.steps[mission.steps.length - 1])}.</p><div class="mission-meta"><span>${Math.round(mission.durationSeconds / 60)} min</span><span>+${mission.sourceXp} XP</span><span>${done ? '✓ Practiced' : 'Gentle'}</span></div><button class="primary" data-mission="${mission.id}">${done ? 'Practice again' : 'Start mission'}</button></article>`;
     }).join('');
 
     $('#missionGrid').querySelectorAll('[data-mission]').forEach(button => {

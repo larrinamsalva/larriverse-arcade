@@ -379,3 +379,31 @@ html.larriverse-high-contrast body[data-classic="chill-brain-rewards"] :is(.skil
     .icon-button,.soft-button,.secondary,.primary,.mission-card,.option-card,.avatar-option,.age-option
   ){transition:none}
 }
+
+/* Four locally bundled illustrated settings make each practice path recognizable. */
+body[data-classic="chill-brain-rewards"]{
+  font-family:"DejaVu Sans","Noto Sans",Nunito,ui-rounded,system-ui,sans-serif;
+}
+body[data-classic="chill-brain-rewards"] :is(button,input,select){font-family:inherit}
+.session-view[hidden]{display:none!important}
+.mission-art,
+.session-art{
+  display:block;
+  width:100%;
+  object-fit:cover;
+  border:2px solid rgba(15,110,86,.22);
+  border-radius:18px;
+  background:#d7e9e1;
+}
+.mission-art{height:132px;margin-bottom:15px}
+.mission-card .recommended-tag{z-index:1}
+.session-art{height:190px;border-radius:24px}
+.session-stage .breath-orb{position:relative;margin-top:-66px}
+html.larriverse-dark .mission-art,
+html.larriverse-dark .session-art{border-color:#a99dcf}
+html.larriverse-high-contrast .mission-art,
+html.larriverse-high-contrast .session-art{border-color:#fff}
+@media(max-width:680px){
+  .session-art{height:145px}
+  .session-stage .breath-orb{margin-top:-42px}
+}
