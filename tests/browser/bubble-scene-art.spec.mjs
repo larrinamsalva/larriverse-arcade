@@ -20,6 +20,17 @@ test('Bubble Resonance changes illustrated settings every twenty levels without 
   await expect(page.locator('#sound')).toHaveAttribute('aria-pressed', 'false');
   await expect(page.locator('#legend .number-legend span')).toHaveCount(6);
   await expect(page.locator('#legend .power-legend span')).toHaveCount(3);
+  // Read actual canvas pixels: a CSS/theme check cannot catch an unavailable canvas font.
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+  const visibleDigitPixels = await page.locator('#game').evaluate(canvas => {
+    const pixels = canvas.getContext('2d').getImageData(43, 43, 10, 10).data;
+    let count = 0;
+    for (let i = 0; i < pixels.length; i += 4) {
+      if (pixels[i] > 225 && pixels[i + 1] > 225 && pixels[i + 2] > 225 && pixels[i + 3] > 200) count++;
+    }
+    return count;
+  });
+  expect(visibleDigitPixels, 'the first numbered bubble must have a visible white digit').toBeGreaterThan(0);
 
   for (const level of [1,20,21,40,41,60,61,80]) {
     await page.evaluate(n => window.__bubbleSceneQA(n), level);
